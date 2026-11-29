@@ -10,8 +10,6 @@
 
 [![Play in Browser](https://img.shields.io/badge/Play%20Now-laserfast.net-14D9A6?style=for-the-badge)](https://laserfast.net)
 [![Latest Release](https://img.shields.io/github/v/release/SubClimax-DJ/LaserFast-Downloads?style=for-the-badge&color=E94E77)](https://github.com/SubClimax-DJ/LaserFast-Downloads/releases/latest)
-[![Watch Promo Clip 1](https://img.shields.io/badge/Watch-Promo%20Clip%201-F59E0B?style=for-the-badge)](media/promovid1.webm)
-[![Watch Promo Clip 2](https://img.shields.io/badge/Watch-Promo%20Clip%202-7C3AED?style=for-the-badge)](media/promovid2.webm)
 
 <br>
 
@@ -37,9 +35,9 @@
 
 ## Gameplay Clips
 
-| Action Clip 1 | Action Clip 2 | Full Promo Trailer |
-| :---: | :---: | :---: |
-| [**Watch `promovid1.webm`**](media/promovid1.webm) | [**Watch `promovid2.webm`**](media/promovid2.webm) | [**Watch `LaserFast_Ad.mp4`**](media/LaserFast_Ad.mp4) |
+| Action Clip 1 | Action Clip 2 |
+| :---: | :---: |
+| ![LaserFast Gameplay Clip 1](media/promovid1.gif) | ![LaserFast Gameplay Clip 2](media/promovid2.gif) |
 
 ---
 
